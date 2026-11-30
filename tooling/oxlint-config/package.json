@@ -51,7 +51,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "ultracite": "^8.2.0"
+    "ultracite": "^8.3.2"
   },
   "devDependencies": {
     "@anuragbanerjee/tsconfig": "workspace:*",
@@ -62,8 +62,8 @@
   },
   "peerDependencies": {
     "@shadcn/lint": ">=0.2.5 <1",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": ">=7.0.2006"
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": ">=7.0.2009"
   },
   "peerDependenciesMeta": {
     "@shadcn/lint": {
