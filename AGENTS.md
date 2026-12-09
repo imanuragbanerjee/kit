@@ -33,7 +33,7 @@ For registry authoring and CLI usage follow the `shadcn` skill (`.agents/skills/
 
 ## Agent skills
 
-Installed with the skills.sh CLI (`.agents/skills`, symlinked from `.claude/skills`, locked in `skills-lock.json`). Update with `bunx skills update`; they are third-party files, so do not edit them and keep them out of oxfmt and oxlint. Our own skills live in `skills/<name>/SKILL.md`; edit them there, then reinstall with `bunx skills add . --skill <name> --yes`.
+Installed with the skills.sh CLI for Codex only (`.agents/skills`, locked in `skills-lock.json`). Do not add `.claude/skills` links or `CLAUDE.md`. Explicitly use `--agent codex` for additions/restoration; restore with `bunx skills install --frozen-lockfile --agent codex`. Update with `bunx skills update --project` while retaining the Codex-only target. Third-party skill files are manager-owned, so do not edit them and keep them out of oxfmt and oxlint. Our own skills live in `skills/<name>/SKILL.md`; edit them there, then reinstall with `bunx skills add . --skill <name> --agent codex --yes`.
 
 ## Releases
 
