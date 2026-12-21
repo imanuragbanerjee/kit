@@ -15,7 +15,7 @@
       "fixtures/*"
     ],
     "catalog": {
-      "@base-ui/react": "^1.9.0",
+      "@base-ui/react": "^1.10.0",
       "@changesets/changelog-github": "^2.0.1",
       "@changesets/cli": "^3.2.0",
       "@fontsource-variable/geist": "^5.3.1",
@@ -28,18 +28,18 @@
       "class-variance-authority": "^0.7.1",
       "cn": "^0.5.2",
       "lefthook": "^2.3.3",
-      "next": "^16.5.2",
+      "next": "^16.5.3",
       "oxfmt": "^0.83.0",
       "oxlint": "^1.98.0",
-      "oxlint-tsgolint": "^7.0.2009",
+      "oxlint-tsgolint": "^7.1.2000",
       "react": "^19.3.1",
       "react-dom": "^19.3.1",
       "shadcn": "^4.24.1",
       "tailwindcss": "^4.3.5",
       "taze": "^21.3.0",
-      "turbo": "^2.11.15",
+      "turbo": "^2.11.17",
       "tw-animate-css": "^1.5.0",
-      "typescript": "^7.0.2",
+      "typescript": "^7.1.2",
       "ultracite": "^8.3.2"
     }
   },
